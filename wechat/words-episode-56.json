@@ -1,0 +1,42 @@
+[
+  {
+    "word": "tight",
+    "phonetic": "/taɪt/",
+    "meaning": "adj.（衣服）紧的，紧身的",
+    "en": "This shirt is too tight across the shoulders.",
+    "zh": "这件衬衫肩部太紧了。",
+    "tip": "too tight across the shoulders（肩部太紧）"
+  },
+  {
+    "word": "sleeve",
+    "phonetic": "/sliːv/",
+    "meaning": "n. 袖子",
+    "en": "The sleeves stop above my wrists.",
+    "zh": "袖口还没到我的手腕。",
+    "tip": "long sleeves / short sleeves（长袖／短袖）"
+  },
+  {
+    "word": "length",
+    "phonetic": "/leŋθ/",
+    "meaning": "n. 长度",
+    "en": "Could we check the sleeve length before I exchange the shirt?",
+    "zh": "换衬衫前，我们能核对一下袖长吗？",
+    "tip": "sleeve length（袖长）"
+  },
+  {
+    "word": "fit",
+    "phonetic": "/fɪt/",
+    "meaning": "v.（尺寸、形状）合适；合身",
+    "en": "The larger shirt fits me well.",
+    "zh": "大一号的衬衫很合身。",
+    "tip": "fit someone well（很合某人的身）"
+  },
+  {
+    "word": "exchange",
+    "phonetic": "/ɪksˈtʃeɪndʒ/",
+    "meaning": "v. 换货；把……换成……",
+    "en": "Can I exchange this shirt for a larger one?",
+    "zh": "我能把这件衬衫换成大一号的吗？",
+    "tip": "exchange A for B（把 A 换成 B）"
+  }
+]

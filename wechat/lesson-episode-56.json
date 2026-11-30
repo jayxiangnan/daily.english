@@ -1,0 +1,82 @@
+{
+  "title": "衬衫肩部紧、袖子短，怎样换到合身的一件？",
+  "wechat_title": "每日 5 词 · 第 56 期（2026年11月30日）",
+  "wechat_digest": "衬衫肩部紧、袖子短，怎样换到合身的一件？",
+  "lead": "示例情境：琳把新买的 M 码衬衫带回店里，肩部太紧，袖口也没到手腕。她先说明两处问题，核实换货条件，再试穿 L 码，确认肩部和袖长后才换货。人物、尺码、购买时间、店内规则及结果均为教学设定。学完可以具体描述衣服哪里不合身，并提出换码请求。",
+  "dialogue": [
+    {
+      "en": "Lin: I bought this medium shirt yesterday. It’s too tight across the shoulders, and the sleeves are too short.",
+      "zh": "琳：我昨天买了这件 M 码衬衫。肩部太紧，袖子也太短。"
+    },
+    {
+      "en": "Clerk: Do you have the receipt? Has the shirt been washed or worn outside?",
+      "zh": "店员：您带收据了吗？衬衫洗过或者穿出门过吗？"
+    },
+    {
+      "en": "Lin: Here’s the receipt. I only tried it on at home. It hasn’t been washed, and the tags are still attached.",
+      "zh": "琳：这是收据。我只在家试穿过。没洗过，吊牌也还在。"
+    },
+    {
+      "en": "Clerk: Our exchange policy allows exchanges within seven days with a receipt, provided the shirt is unwashed, has not been worn outside, and still has its tags. Yours meets those conditions.",
+      "zh": "店员：我们的换货规则是，购买后七天内，凭收据，衬衫未洗、未穿出门且保留吊牌，可以换货。您这件符合这些条件。"
+    },
+    {
+      "en": "Lin: Could I exchange it for a large in the same color? I’d like to check the sleeve length first.",
+      "zh": "琳：能换成同色的 L 码吗？我想先核对一下袖长。"
+    },
+    {
+      "en": "Clerk: Yes, we have one. Please try it on and move your arms to see how it fits.",
+      "zh": "店员：可以，我们有一件。请试穿一下，活动双臂，看看是否合身。"
+    },
+    {
+      "en": "Lin: This one fits me well. I can move my arms easily, and the sleeves reach my wrists. I’ll take this one.",
+      "zh": "琳：这件很合身。双臂活动自如，袖子也到了手腕。我就换这件。"
+    },
+    {
+      "en": "Clerk: The exchange is complete. Here’s your new receipt.",
+      "zh": "店员：换货办好了。这是您的新收据。"
+    }
+  ],
+  "notes": {
+    "tight": {
+      "usage": "tight 说贴身程度；small 说整体尺寸。衣服可能只有肩部 tight，不能只用 small 代替具体问题。",
+      "pitfall": "too tight 表示紧得不合适；a little tight 只是有点紧。不要把 too tight 当成“很合身”的赞美。"
+    },
+    "sleeve": {
+      "usage": "sleeve 是袖子；cuff 是袖口这一小部分。袖长不够说 the sleeves are too short，不能把整只袖子都叫 cuff。",
+      "pitfall": "一件衬衫的两只袖子通常用复数 sleeves；The sleeves are too short，谓语也要用 are。"
+    },
+    "length": {
+      "usage": "length 是长度这一维度；size 是整体尺码。同为 L 码，sleeve length 也可能不同，所以还要试穿。",
+      "pitfall": "length 是名词，long 是形容词：The length is right 或 The sleeves are long enough，不说 The sleeves are length。"
+    },
+    "fit": {
+      "usage": "fit 说尺寸或形状合适；suit 说颜色、款式等适合某人。A shirt can suit you but not fit you：款式适合你，尺寸却不合身。",
+      "pitfall": "衣物作主语，人作宾语：This shirt fits me，不说 I fit this shirt。单数 shirt 后的动词用 fits。"
+    },
+    "exchange": {
+      "usage": "exchange 是拿回商品换另一件；return 是退回，未必说明换货；refund 是退款。想换大一码要把目标说清。",
+      "pitfall": "把旧件换成新件用 exchange this shirt for a larger one；for 后是想得到的东西，不用 with 来引出目标商品。"
+    }
+  },
+  "practice": [
+    {
+      "question": "改错：This shirt fit me well. The sleeve length are right too.",
+      "answer": "This shirt fits me well. The sleeve length is right too.",
+      "explanation": "shirt 是单数，动词用 fits；sleeve length 的中心名词是单数 length，因此用 is。"
+    },
+    {
+      "question": "根据对话，为什么店员同意换货？换 L 码前，琳又核实了什么？用 length 或 fit 写一句英文。",
+      "answer": "她在七天内凭收据办理，衣服未洗、未穿出门且保留吊牌。She checked the sleeve length and tried on the larger shirt to see if it fit.",
+      "explanation": "昨日购买在七天内；规则中的各项条件都满足。她没有仅凭尺码标签判断是否合身。"
+    },
+    {
+      "question": "新情境：你买的夹克肩部太紧，想换大一号。用 tight 和 exchange 写出请求，再用 fit 询问能否先试穿。",
+      "answer": "This jacket is too tight across the shoulders. Could I exchange it for a larger one? Could I try it on first to see if it fits?",
+      "explanation": "先指出具体问题，再用 exchange A for B 说明目标；试穿核实尺寸，避免把款式好看当作合身。"
+    }
+  ],
+  "takeaway_en": "This shirt is too tight across the shoulders. Could I exchange it for a larger one?",
+  "takeaway_zh": "这件衬衫肩部太紧了。我能换成大一号的吗？",
+  "closing": ""
+}
