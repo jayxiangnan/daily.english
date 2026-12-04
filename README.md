@@ -24,6 +24,7 @@
 
 | 期数 | 日期 | 单词 |
 |------|------|------|
+| [第 57 期：用街名与地标核实咖啡馆路线](archive/2026-12-04.md) | 2026-12-04 | avenue · block · opposite · landmark · destination |
 | [第 56 期：衬衫不合身时核实换码](archive/2026-11-30.md) | 2026-11-30 | tight · sleeve · length · fit · exchange |
 | [第 55 期：胃口不大时核实份量与辣度](archive/2026-11-27.md) | 2026-11-27 | menu · portion · appetite · recommend · mild |
 | [第 54 期：办公室闷时协商开窗通风](archive/2026-11-26.md) | 2026-11-26 | stuffy · temperature · breeze · circulate · comfortable |

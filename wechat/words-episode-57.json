@@ -1,0 +1,42 @@
+[
+  {
+    "word": "avenue",
+    "phonetic": "/ˈæv.ə.nuː/",
+    "meaning": "n. 大街；林荫大道",
+    "en": "The café is on Oak Avenue.",
+    "zh": "咖啡馆在橡树大道上。",
+    "tip": "on Oak Avenue（在橡树大道上）"
+  },
+  {
+    "word": "block",
+    "phonetic": "/blɑːk/",
+    "meaning": "n.（美式英语）两条横街之间的一段街道；街区",
+    "en": "Walk one block east along Oak Avenue.",
+    "zh": "沿橡树大道向东走一个街区。",
+    "tip": "one block away（相隔一个街区）"
+  },
+  {
+    "word": "opposite",
+    "phonetic": "/ˈɑː.pə.zɪt/",
+    "meaning": "prep. 在……对面",
+    "en": "The café is opposite the library.",
+    "zh": "咖啡馆在图书馆对面。",
+    "tip": "opposite the library（在图书馆对面）"
+  },
+  {
+    "word": "landmark",
+    "phonetic": "/ˈlænd.mɑːrk/",
+    "meaning": "n.（帮助辨认位置的）地标，显眼建筑物",
+    "en": "The clock tower is a useful landmark.",
+    "zh": "钟楼是一个便于认路的地标。",
+    "tip": "use a building as a landmark（用建筑物作认路参照）"
+  },
+  {
+    "word": "destination",
+    "phonetic": "/ˌdes.təˈneɪ.ʃən/",
+    "meaning": "n. 目的地",
+    "en": "We reached our destination after checking the street name.",
+    "zh": "核对街名后，我们到达了目的地。",
+    "tip": "reach your destination（到达目的地）"
+  }
+]

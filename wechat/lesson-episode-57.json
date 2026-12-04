@@ -1,0 +1,86 @@
+{
+  "title": "同名咖啡馆容易走错，怎样核实步行方向？",
+  "wechat_title": "每日 5 词 · 第 57 期（2026年12月4日）",
+  "wechat_digest": "同名咖啡馆容易走错，怎样核实步行方向？",
+  "lead": "示例情境：琳在橡树大道与松树街的路口，要去 Blue Cup 咖啡馆，却发现地图上有两家同名店。她向朋友核实门店，再问清行进方向、距离和认路参照。人物、店名、街道布局与到达结果均为教学设定。学完可以核实目的地，并用街名、街区和地标说明路线。",
+  "dialogue": [
+    {
+      "en": "Lin: I’m at Oak Avenue and Pine Street. There are two Blue Cup cafés on the map. Which one do you mean?",
+      "zh": "琳：我在橡树大道和松树街的交叉口。地图上有两家 Blue Cup 咖啡馆。你指的是哪一家？"
+    },
+    {
+      "en": "Jay: The one on Oak Avenue, opposite the library. The other branch is on Lake Road.",
+      "zh": "杰：橡树大道上、图书馆对面的那家。另一家分店在湖路上。"
+    },
+    {
+      "en": "Lin: Good, so the Oak Avenue branch is my destination. Which way should I go from here?",
+      "zh": "琳：好，那我要去的是橡树大道店。从这里该往哪边走？"
+    },
+    {
+      "en": "Jay: Walk one block east along Oak Avenue, from Pine Street to Maple Street. Stay on the south side of the avenue.",
+      "zh": "杰：沿橡树大道向东走一个街区，从松树街走到枫树街。沿大道南侧走。"
+    },
+    {
+      "en": "Lin: Is there a landmark I can look for?",
+      "zh": "琳：有什么地标可以帮我认路吗？"
+    },
+    {
+      "en": "Jay: Yes. There’s a clock tower beside the café, just before Maple Street. The library is across Oak Avenue on the north side.",
+      "zh": "杰：有。咖啡馆旁有座钟楼，就在到枫树街之前。图书馆在橡树大道的马路对面，也就是北侧。"
+    },
+    {
+      "en": "Lin: One block east, on the south side, beside the clock tower and opposite the library. I’ll follow that route.",
+      "zh": "琳：向东一个街区，在南侧，钟楼旁边、图书馆对面。我就按这条路线走。"
+    },
+    {
+      "en": "Lin, a few minutes later: I’ve reached the café beside the clock tower. The sign says Blue Cup, Oak Avenue.",
+      "zh": "几分钟后，琳：我到钟楼旁的咖啡馆了。招牌上写着 Blue Cup，橡树大道店。"
+    },
+    {
+      "en": "Jay: That’s the right branch. I’m inside.",
+      "zh": "杰：就是这家店。我在里面。"
+    }
+  ],
+  "notes": {
+    "avenue": {
+      "usage": "avenue 常用于较宽的大街或正式路名；street 也是街道，但路名里的类型词不能随意替换。Oak Avenue 和 Oak Street 可能是两条路。",
+      "pitfall": "表示在某条街上，美式英语常用 on：on Oak Avenue。路牌上的 Ave. 是 Avenue 的缩写，核对时要连同 Oak 一起看。"
+    },
+    "block": {
+      "usage": "block 在本期表示横街之间的一段路；corner 是拐角或街角。walk one block 是走完一段，不是只走到最近的拐角。",
+      "pitfall": "block 不是固定的米数，不能把 one block 一律翻译成“一百米”。两段用 two blocks，注意复数。"
+    },
+    "opposite": {
+      "usage": "opposite 表示在另一侧相对的位置；beside 表示在旁边。咖啡馆可以 beside the clock tower，同时 opposite the library。",
+      "pitfall": "opposite 在这里直接接名词：opposite the library，不在中间加 of。若换用 across，要说 across the street from the library。"
+    },
+    "landmark": {
+      "usage": "landmark 是显眼、容易识别的认路参照；address 是具体地址。不是所有 landmark 都是著名景点，附近一座钟楼也可以作参照。",
+      "pitfall": "landmark 是可数名词，问一个参照物说 Is there a landmark nearby?，不要漏掉 a。"
+    },
+    "destination": {
+      "usage": "destination 是最终要去的地点；direction 是行进方向。知道往东走，仍不代表已确认要去哪家门店。",
+      "pitfall": "到达可说 reach your destination 或 arrive at your destination；reach 后直接接宾语，不说 reach to your destination。"
+    }
+  },
+  "practice": [
+    {
+      "question": "根据对话判断并改正：琳应该向西走一个街区，到湖路上的分店。请用 destination 写一句英文说明正确目的地。",
+      "answer": "应沿橡树大道向东走一个街区。Her destination is the Blue Cup café on Oak Avenue, opposite the library.",
+      "explanation": "先由大道名和图书馆核实分店，再确认向东的路线；湖路店是另一家。"
+    },
+    {
+      "question": "改错：The café is opposite of the library. We finally reached to our destination.",
+      "answer": "The café is opposite the library. We finally reached our destination.",
+      "explanation": "本句 opposite 作介词，直接接 the library；reach 作及物动词，直接接 destination。"
+    },
+    {
+      "question": "新情境：朋友要去的书店在 Cedar Avenue 上，从他所在路口向北两个街区，位于邮局对面。用 avenue、block、opposite 写两句指路信息。",
+      "answer": "Walk two blocks north along Cedar Avenue. The bookstore is opposite the post office.",
+      "explanation": "two 后用 blocks；along 引出沿着的道路；opposite 表示马路另一侧相对的位置。这是一组新的示例路线。"
+    }
+  ],
+  "takeaway_en": "Which branch do you mean, and what landmark should I look for?",
+  "takeaway_zh": "你指的是哪家分店？我该找什么地标来认路？",
+  "closing": ""
+}
