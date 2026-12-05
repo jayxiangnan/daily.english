@@ -24,6 +24,7 @@
 
 | 期数 | 日期 | 单词 |
 |------|------|------|
+| [第 58 期：找回笔记并腾出桌面空间](archive/2026-12-05.md) | 2026-12-05 | clutter · essential · discard · stack · neat |
 | [第 57 期：用街名与地标核实咖啡馆路线](archive/2026-12-04.md) | 2026-12-04 | avenue · block · opposite · landmark · destination |
 | [第 56 期：衬衫不合身时核实换码](archive/2026-11-30.md) | 2026-11-30 | tight · sleeve · length · fit · exchange |
 | [第 55 期：胃口不大时核实份量与辣度](archive/2026-11-27.md) | 2026-11-27 | menu · portion · appetite · recommend · mild |
@@ -91,7 +92,6 @@
 
 | 日期 | 文章 | 在线页面 |
 |------|------|----------|
-| 2026-12-05 | [悬泉置的回文：一笔马料账如何得到答复](archive/history-2026-12-05.md) | [阅读页面](outputs/history-2026-12-05.html) |
 | 2026-12-04 | [六十三小石谷物：河西官道上的一笔跨县账](archive/history-2026-12-04.md) | [阅读页面](outputs/history-2026-12-04.html) |
 | 2026-11-30 | [马匹出勤那一天：悬泉置日作簿留下了什么](archive/history-2026-11-30.md) | [阅读页面](outputs/history-2026-11-30.html) |
 | 2026-11-27 | [缺马之后：谁为悬泉置补上传马？](archive/history-2026-11-27.md) | [阅读页面](outputs/history-2026-11-27.html) |

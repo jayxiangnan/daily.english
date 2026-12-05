@@ -1,0 +1,86 @@
+{
+  "title": "桌面太乱找不到笔记，怎样腾出工作空间？",
+  "wechat_title": "每日 5 词 · 第 58 期（2026年12月5日）",
+  "wechat_digest": "桌面太乱找不到笔记，怎样腾出工作空间？",
+  "lead": "示例情境：琳准备明天的展示，却被桌上散乱的纸张挡住，找不到笔记，也放不下电脑。她与朋友先核实哪些材料必须保留，再清理和收纳。人物、物品、时间及整理结果均为教学设定。学完可以说明保留理由、区分丢弃与收好，并描述整理后的桌面。",
+  "dialogue": [
+    {
+      "en": "Lin: My presentation notes are somewhere in this clutter. I can’t find them, and there’s no room for my laptop.",
+      "zh": "琳：展示笔记就在这堆杂乱的东西里。我找不到，桌上也没地方放电脑。"
+    },
+    {
+      "en": "Jay: Before we discard anything, which papers are essential for tomorrow?",
+      "zh": "杰：丢东西之前，先确认哪些纸张明天必不可少？"
+    },
+    {
+      "en": "Lin: The handwritten notes and the signed form. Let’s check every page before moving anything.",
+      "zh": "琳：手写笔记和签过字的表格。移动东西前，我们先逐页检查。"
+    },
+    {
+      "en": "Jay: Here are the notes, under these empty envelopes. I’ve checked inside each envelope; they’re all empty.",
+      "zh": "杰：笔记在这里，在这些空信封下面。我检查了每个信封里面，都是空的。"
+    },
+    {
+      "en": "Lin: Good. I’ll keep the notes and the signed form in this folder and discard only the empty envelopes.",
+      "zh": "琳：好。我把笔记和签字表格放进这个文件夹，只丢掉空信封。"
+    },
+    {
+      "en": "Jay: What about these notebooks? Do you still need them?",
+      "zh": "杰：这些笔记本呢？还需要吗？"
+    },
+    {
+      "en": "Lin: Yes, for next month’s course. I’ll stack them on the shelf, so they’re easy to find later.",
+      "zh": "琳：需要，下个月的课程还要用。我把它们叠放在架子上，以后容易找到。"
+    },
+    {
+      "en": "Jay: Now the desk is neat, and your laptop fits. Keep today’s notes beside it and put the folder back on the shelf when you finish.",
+      "zh": "杰：现在桌面整洁了，也放得下电脑了。今天要用的笔记放在电脑旁，用完再把文件夹放回架子上。"
+    },
+    {
+      "en": "Lin: That works. I can read the notes while I prepare my slides.",
+      "zh": "琳：这样可以。我准备幻灯片时就能一边看笔记了。"
+    }
+  ],
+  "notes": {
+    "clutter": {
+      "usage": "clutter 强调东西杂乱堆放、占据空间；rubbish 指垃圾。重要笔记也可能混在 clutter 里，不能因此都当垃圾。",
+      "pitfall": "作本期不可数名词时说 too much clutter，不说 too many clutters。"
+    },
+    "essential": {
+      "usage": "essential 比 useful 更强：useful 是有帮助，essential 是缺了就难以完成目标。保留范围应根据具体用途判断。",
+      "pitfall": "说 It is essential to check each page（逐页检查很必要），不要写成 It is essential check each page。"
+    },
+    "discard": {
+      "usage": "discard 表示不再保留，语气比 throw away 稍正式；put away 是收起来以后还用。暂时不用的笔记应收好，而非 discard。",
+      "pitfall": "discard 是及物动词，直接接物品：discard the envelopes，不加 away。动词重音在第二音节。"
+    },
+    "stack": {
+      "usage": "stack 强调一件叠在另一件上；spread out 是摊开。纸张叠起来省空间，查找时却可能需要摊开。",
+      "pitfall": "stack 作动词直接接宾语；“一摞笔记本”则用名词结构 a stack of notebooks，不能漏掉 of。"
+    },
+    "neat": {
+      "usage": "neat 强调摆放有序；clean 强调没有污垢。擦干净的桌子仍可能堆满散乱纸张，clean 不一定 neat。",
+      "pitfall": "neat 是形容词；修饰动作要用 neatly：stack the books neatly，不说 stack the books neat。"
+    }
+  },
+  "practice": [
+    {
+      "question": "对话中的笔记本今天不用，为什么没有 discard？用 essential 或 stack 写一句说明保留或整理理由。",
+      "answer": "They are essential for next month’s course, so Lin stacks them on the shelf.",
+      "explanation": "暂时不用不等于以后不需要；先确认用途，再叠放保留。"
+    },
+    {
+      "question": "改错：There are too many clutters. Please stack the notebooks neat.",
+      "answer": "There is too much clutter. Please stack the notebooks neatly.",
+      "explanation": "clutter 在这里不可数；neatly 修饰 stack 这个动作。"
+    },
+    {
+      "question": "新情境：整理画具时，旧画册下周仍要用，检查过的空包装已不需要。用 stack 与 discard 写两句，分别说明如何处理。",
+      "answer": "Stack the old art books on the shelf. Discard the empty packaging after checking it.",
+      "explanation": "画册叠放保留；空包装确认不再需要后丢弃。不能因为 old 就把画册当垃圾。"
+    }
+  ],
+  "takeaway_en": "Let’s check what we still need before we discard anything.",
+  "takeaway_zh": "我们先确认还需要什么，再丢东西。",
+  "closing": ""
+}

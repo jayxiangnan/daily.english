@@ -1,0 +1,42 @@
+[
+  {
+    "word": "clutter",
+    "phonetic": "/ˈklʌt̬.ɚ/",
+    "meaning": "n. 杂乱堆放的物品；杂乱状态（不可数）",
+    "en": "I found my notes under the clutter on my desk.",
+    "zh": "我在桌上杂乱的物品下面找到了笔记。",
+    "tip": "clear the clutter（清理杂乱物品）"
+  },
+  {
+    "word": "essential",
+    "phonetic": "/ɪˈsen.ʃəl/",
+    "meaning": "adj. 必不可少的；必要的",
+    "en": "These notes are essential for tomorrow’s presentation.",
+    "zh": "这些笔记对明天的展示必不可少。",
+    "tip": "be essential for something（对……必不可少）"
+  },
+  {
+    "word": "discard",
+    "phonetic": "/dɪˈskɑːrd/",
+    "meaning": "v. 丢弃不再需要的东西",
+    "en": "I discarded the empty envelopes after checking them.",
+    "zh": "检查后，我丢掉了那些空信封。",
+    "tip": "discard unwanted items（丢弃不需要的物品）"
+  },
+  {
+    "word": "stack",
+    "phonetic": "/stæk/",
+    "meaning": "v. 将……整齐叠放",
+    "en": "I stacked the notebooks on the shelf.",
+    "zh": "我把笔记本叠放在架子上。",
+    "tip": "stack something neatly（把……整齐叠放）"
+  },
+  {
+    "word": "neat",
+    "phonetic": "/niːt/",
+    "meaning": "adj. 整洁的；摆放有序的",
+    "en": "The desk is neat, with only today’s notes beside the laptop.",
+    "zh": "桌面整洁，电脑旁只放着今天要用的笔记。",
+    "tip": "keep something neat（使……保持整洁）"
+  }
+]
